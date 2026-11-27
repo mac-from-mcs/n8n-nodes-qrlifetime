@@ -1,12 +1,24 @@
 {
   "name": "n8n-nodes-qrlifetime",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n node for QRLifetime: create, read, update and delete dynamic QR codes and short links that keep working even if you cancel, and read their scan counts.",
-  "keywords": ["n8n-community-node-package", "qr code", "dynamic qr code", "short link", "qrlifetime"],
+  "keywords": [
+    "n8n-community-node-package",
+    "qr code",
+    "dynamic qr code",
+    "short link",
+    "qrlifetime"
+  ],
   "license": "MIT",
   "homepage": "https://qrlifetime.com/developers/",
-  "author": { "name": "MCS", "email": "hello@qrlifetime.com" },
-  "repository": { "type": "git", "url": "https://github.com/mac-from-mcs/n8n-nodes-qrlifetime.git" },
+  "author": {
+    "name": "MCS",
+    "email": "hello@qrlifetime.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mac-from-mcs/n8n-nodes-qrlifetime.git"
+  },
   "scripts": {
     "build": "n8n-node build",
     "dev": "n8n-node dev",
@@ -15,12 +27,18 @@
     "release": "n8n-node release",
     "prepublishOnly": "n8n-node prerelease"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "n8n": {
     "n8nNodesApiVersion": 1,
     "strict": true,
-    "credentials": ["dist/credentials/QrLifetimeApi.credentials.js"],
-    "nodes": ["dist/nodes/QrLifetime/QrLifetime.node.js"]
+    "credentials": [
+      "dist/credentials/QrLifetimeApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/QrLifetime/QrLifetime.node.js"
+    ]
   },
   "devDependencies": {
     "@n8n/node-cli": "0.58.7",
